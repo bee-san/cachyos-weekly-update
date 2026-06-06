@@ -6,6 +6,16 @@ This does not disable or replace `cachyos-update`; it is a safer command to use 
 
 ## Install
 
+Because this repository is private by default, install from an authenticated clone:
+
+```bash
+gh repo clone bee-san/cachyos-weekly-update /tmp/cachyos-weekly-update
+mkdir -p ~/.local/bin
+install -m 755 /tmp/cachyos-weekly-update/cachyos-weekly-update.sh ~/.local/bin/cachyos-weekly-update
+```
+
+If you make the repository public later, you can install directly from the raw file:
+
 ```bash
 mkdir -p ~/.local/bin
 curl -fsSL https://raw.githubusercontent.com/bee-san/cachyos-weekly-update/main/cachyos-weekly-update.sh \
