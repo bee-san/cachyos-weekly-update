@@ -1,6 +1,6 @@
 # CachyOS Weekly Update
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 A small Bash wrapper for CachyOS' `cachyos-update` that only runs the updater when the last successful run was at least 7 days ago.
 
